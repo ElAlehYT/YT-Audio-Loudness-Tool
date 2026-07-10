@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/github/stars/ElAlehYT/YT-Audio-Loudness-Tool?style=social" alt="Stars">
   <img src="https://img.shields.io/badge/Python-3.x-blue" alt="Python 3.x">
   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey" alt="Platform Windows">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>
 
 Navegation 🌐 [English](#gb-english) | [Español](#es-español)
@@ -26,7 +27,17 @@ dejarlo listo para subir.
 > haz clic en **Más información → Ejecutar de todas formas**. Esto es normal 
 > en apps de código privado/indie sin certificado de firma. Puedes comprobar 
 > el análisis del archivo en VirusTotal y verificar el hash SHA256 incluido 
-> en cada release.
+> en cada release. Es posible que algunos motores de VirusTotal marquen el 
+> `.exe` como falso positivo; esto se debe simplemente a la falta de un 
+> certificado de firma de código (los certificados rondan los 10$/mes) y 
+> no a que el archivo contenga nada malicioso.
+
+> 🔒 **Sobre el código fuente**: este repositorio incluye únicamente el 
+> código de la interfaz gráfica (`gui.py`), el punto de entrada (`main.py`) 
+> y el registro de procesos (`process_registry.py`) a modo de muestra. La 
+> lógica de análisis y normalización de audio (medición de LUFS, algoritmo de 
+> normalización en dos pasadas, etc.) es privada y no se publica, ya que es 
+> el resultado de bastante tiempo de desarrollo y pruebas propias.
 
 ### ✨ Funciones
 
@@ -55,7 +66,15 @@ dejarlo listo para subir.
   winget install Gyan.FFmpeg --accept-source-agreements --accept-package-agreements
   ```
 
-Una vez instalado `ffmpeg`, descarga el `.zip` de la [última release](../../releases/latest), descomprímelo entero y ejecuta `ElAleh Audio Analyzer.exe`.
+- **Comprobar la instalación**: para verificar que `ffmpeg` quedó correctamente instalado y accesible desde el path (por cualquiera de los dos métodos anteriores), abre una nueva terminal (PowerShell o CMD) y ejecuta:
+
+  ```powershell
+  ffmpeg -version
+  ```
+
+  Si ves la información de la versión, ya está listo. Si te da un error de "no se reconoce como comando", cierra y vuelve a abrir la terminal (o reinicia el PC) para que se actualice el path, o revisa que la ruta a la carpeta `bin` se haya añadido correctamente.
+
+Una vez instalado `ffmpeg`, descarga el `.exe` de la [última release](../../releases/latest) (contiene absolutamente todo lo necesario) y ejecuta `YT Audio Loudness Tool.exe`.
 
 ### 🙌 Créditos
 
@@ -80,7 +99,17 @@ file in two passes (EBU R128) so it's ready to upload.
 > when opening the `.exe`, since it isn't digitally signed. Just click 
 > **More info → Run anyway**. This is normal for closed-source/indie apps 
 > without a signing certificate. You can check the file analysis on 
-> VirusTotal and verify the SHA256 hash included with every release.
+> VirusTotal and verify the SHA256 hash included with every release. Some 
+> VirusTotal engines may flag the `.exe` as a false positive; this is simply 
+> due to the lack of a code-signing certificate (certificates run about 
+> $10/month) and not because the file contains anything malicious.
+
+> 🔒 **About the source code**: this repository only includes the graphical 
+> interface code (`gui.py`), the entry point (`main.py`) and the process 
+> registry (`process_registry.py`) as samples. The audio analysis and 
+> normalization logic (LUFS measurement, two-pass normalization algorithm, 
+> etc.) is kept private, as it's the result of significant development and 
+> testing time on my end.
 
 ### ✨ Features
 
@@ -107,7 +136,15 @@ file in two passes (EBU R128) so it's ready to upload.
   winget install Gyan.FFmpeg --accept-source-agreements --accept-package-agreements
   ```
 
-Once `ffmpeg` is installed, download the `.zip` from the [latest release](../../releases/latest), extract it completely and run `ElAleh Audio Analyzer.exe`.
+- **Verify the installation**: to check that `ffmpeg` was correctly installed and is accessible from the path (via either method above), open a new terminal (PowerShell or CMD) and run:
+
+  ```powershell
+  ffmpeg -version
+  ```
+
+  If you see the version info, you're all set. If you get a "not recognized as a command" error, close and reopen the terminal (or restart your PC) so the path updates, or double-check that the `bin` folder path was added correctly.
+
+Once `ffmpeg` is installed, download the `.exe` from the [latest release](../../releases/latest) (it contains absolutely everything you need) and run `YT Audio Loudness Tool.exe`.
 
 ### 🙌 Credits
 
