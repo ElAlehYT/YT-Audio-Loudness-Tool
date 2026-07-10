@@ -1,12 +1,11 @@
 # YT-Audio-Loudness-Tool
 
 <p>
-  <img src="https://img.shields.io/badge/Downloads-0-blue" alt="Downloads">
-  <img src="https://img.shields.io/badge/latest%20release-v1.0-blue" alt="latest release">
+  <img src="https://img.shields.io/github/downloads/ElAlehYT/YT-Audio-Loudness-Tool/total?label=Downloads&color=blue" alt="Downloads">
+  <img src="https://img.shields.io/github/v/release/ElAlehYT/YT-Audio-Loudness-Tool?label=latest%20release&color=blue" alt="latest release">
   <img src="https://img.shields.io/github/stars/ElAlehYT/YT-Audio-Loudness-Tool?style=social" alt="Stars">
   <img src="https://img.shields.io/badge/Python-3.x-blue" alt="Python 3.x">
   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey" alt="Platform Windows">
-  <img src="https://img.shields.io/badge/License-PolyForm%20Strict%201.0.0-orange" alt="License">
 </p>
 
 Navegation 🌐 [English](#gb-english) | [Español](#es-español)
