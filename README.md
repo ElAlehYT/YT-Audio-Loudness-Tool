@@ -1,2 +1,120 @@
 # YT-Audio-Loudness-Tool
-Analyze and normalize video/audio loudness to YouTube's -14 LUFS standard. Measures LUFS, True Peak and LRA with ffmpeg and auto-normalizes in two passes (EBU R128). Windows desktop app.
+
+<p>
+  <img src="https://img.shields.io/badge/Downloads-0-blue" alt="Downloads">
+  <img src="https://img.shields.io/badge/latest%20release-v1.0-blue" alt="latest release">
+  <img src="https://img.shields.io/github/stars/ElAlehYT/YT-Audio-Loudness-Tool?style=social" alt="Stars">
+  <img src="https://img.shields.io/badge/Python-3.x-blue" alt="Python 3.x">
+  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey" alt="Platform Windows">
+  <img src="https://img.shields.io/badge/License-PolyForm%20Strict%201.0.0-orange" alt="License">
+</p>
+
+Navegation 🌐 [English](#gb-english) | [Español](#es-español)
+
+---
+
+## 🇪🇸 Español
+
+Analizador de loudness para vídeos y audios, pensado para comprobar si tu 
+contenido cumple con el estándar de normalización de volumen de YouTube 
+(-14 LUFS). Mide LUFS integrados, True Peak y LRA usando `ffmpeg`/`ffprobe`, 
+te da un veredicto claro de si tu audio pasa o no los requisitos, y puede 
+normalizar el archivo automáticamente en dos pasadas (EBU R128) para 
+dejarlo listo para subir.
+
+> ⚠️ **Windows Defender puede mostrar un aviso** diciendo "Windows protegió 
+> tu PC" al abrir el `.exe`, ya que no está firmado digitalmente. Simplemente 
+> haz clic en **Más información → Ejecutar de todas formas**. Esto es normal 
+> en apps de código privado/indie sin certificado de firma. Puedes comprobar 
+> el análisis del archivo en VirusTotal y verificar el hash SHA256 incluido 
+> en cada release.
+
+### ✨ Funciones
+
+- **Análisis de loudness**: mide LUFS integrados, True Peak y LRA de cualquier vídeo o audio.
+- **Veredicto YouTube**: te dice al instante si tu archivo cumple el rango permitido (-14.5 a -13.8 LUFS, True Peak máx. +2.0 dBTP).
+- **Normalización en dos pasadas**: ajusta automáticamente el audio a -14 LUFS / -1 dBTP siguiendo el estándar EBU R128, sin recodificar el vídeo (`-c:v copy`).
+- **Informe descargable**: genera un `.txt` con los resultados de todos los archivos analizados.
+- **Multiarchivo**: analiza varios archivos en una sola pasada.
+- **Sin conexión a internet**: todo el análisis se hace en local con `ffmpeg`, no se envían datos a ningún servidor.
+
+### 📥 Instalación
+
+#### Windows
+
+- **Método tradicional**
+
+  Descarga [FFmpeg](https://ffmpeg.org/download.html) desde su página oficial. Extrae el archivo en `c:/` y copia la carpeta `bin` (donde se encuentra el archivo `ffmpeg.exe`). Abre el Panel de Control → Sistema y Seguridad → Sistema → Configuración avanzada del sistema → Variables de entorno. En Variables del sistema, selecciona `Path` y haz clic en Editar. Haz clic en Nuevo y pega la ruta completa de la carpeta `bin` donde se encuentra `ffmpeg.exe` (por ejemplo, `C:\ffmpeg\bin`). Haz clic en Aceptar para guardar los cambios.
+
+- **Video Tutorial**: puedes ver [este video tutorial](https://www.youtube.com/watch?v=RR1LA7FUE4g&t=1s) si el *método tradicional* no te ha quedado claro.
+
+- **VÍA RÁPIDA**: este comando debe ejecutarse en PowerShell, descargará ffmpeg y lo agregará al path.
+
+  (Se necesita Winget, que generalmente viene instalado por defecto en Windows.)
+
+  ```powershell
+  winget install Gyan.FFmpeg --accept-source-agreements --accept-package-agreements
+  ```
+
+Una vez instalado `ffmpeg`, descarga el `.zip` de la [última release](../../releases/latest), descomprímelo entero y ejecuta `ElAleh Audio Analyzer.exe`.
+
+### 🙌 Créditos
+
+Si utilizas este proyecto, por favor incluye el crédito a: ElAlehYT (GitHub): https://github.com/ElAlehYT
+
+### 🛠️ Tecnologías utilizadas
+
+- [ffmpeg](https://ffmpeg.org/)
+- [PyInstaller](https://pyinstaller.org/)
+
+---
+
+## <a name="gb-english"></a>🇬🇧 English
+
+Loudness analyzer for videos and audio files, built to check whether your 
+content complies with YouTube's volume normalization standard (-14 LUFS). 
+It measures integrated LUFS, True Peak and LRA using `ffmpeg`/`ffprobe`, 
+gives you a clear pass/fail verdict, and can automatically normalize the 
+file in two passes (EBU R128) so it's ready to upload.
+
+> ⚠️ **Windows Defender may show a popup** saying "Windows protected your PC" 
+> when opening the `.exe`, since it isn't digitally signed. Just click 
+> **More info → Run anyway**. This is normal for closed-source/indie apps 
+> without a signing certificate. You can check the file analysis on 
+> VirusTotal and verify the SHA256 hash included with every release.
+
+### ✨ Features
+
+- **Loudness analysis**: measures integrated LUFS, True Peak and LRA of any video or audio file.
+- **YouTube verdict**: instantly tells you whether your file passes the allowed range (-14.5 to -13.8 LUFS, max True Peak +2.0 dBTP).
+- **Two-pass normalization**: automatically adjusts audio to -14 LUFS / -1 dBTP following the EBU R128 standard, without re-encoding video (`-c:v copy`).
+- **Downloadable report**: generates a `.txt` file with the results of all analyzed files.
+- **Multi-file**: analyze several files in a single pass.
+- **No internet connection**: all analysis happens locally with `ffmpeg`, no data is sent to any server.
+
+### 📥 Installation
+
+#### Windows
+
+- **Traditional way**
+
+  Download [FFmpeg](https://ffmpeg.org/download.html) from its official website. Extract the file in `c:/` and copy the `bin` folder (where the `ffmpeg.exe` file is located). Open Control Panel → System and Security → System → Advanced System Settings → Environment Variables. In System Variables, select `Path` and click Edit. Click New and paste the full path of the `bin` folder where `ffmpeg.exe` is located (e.g. `C:\ffmpeg\bin`). Click OK to save the changes.
+
+- **FAST WAY**: this command has to be executed in admin PowerShell, this will download ffmpeg and add it to path.
+
+  (Winget is required and is usually installed by default on Windows.)
+
+  ```powershell
+  winget install Gyan.FFmpeg --accept-source-agreements --accept-package-agreements
+  ```
+
+Once `ffmpeg` is installed, download the `.zip` from the [latest release](../../releases/latest), extract it completely and run `ElAleh Audio Analyzer.exe`.
+
+### 🙌 Credits
+
+If you use this project, please credit: ElAlehYT (GitHub): https://github.com/ElAlehYT
+
+### 🛠️ Technologies used
+
+- [ffmpeg](https://ffmpeg.org/)
+- [PyInstaller](https://pyinstaller.org/)
