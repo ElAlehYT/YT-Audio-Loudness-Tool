@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/github/v/release/ElAlehYT/YT-Audio-Loudness-Tool?label=latest%20release&color=blue" alt="latest release">
   <img src="https://img.shields.io/github/stars/ElAlehYT/YT-Audio-Loudness-Tool?style=social" alt="Stars">
   <img src="https://img.shields.io/badge/Python-3.x-blue" alt="Python 3.x">
-  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey" alt="Platform Windows">
+  <img src="https://img.shields.io/badge/Platform-Windows-blue" alt="Platform Windows">
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>
 
